@@ -1,9 +1,0 @@
-fastapi
-uvicorn
-redis
-pyyaml
-scikit-learn
-pandas
-numpy
-click
-rich

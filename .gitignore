@@ -6,4 +6,5 @@ data/
 *.pkl
 *.json
 kinetix-dashboard/node_modules/
-kinetix.egg-info/
+kinetix.egg-info/kinetix.egg-info/
+data/
