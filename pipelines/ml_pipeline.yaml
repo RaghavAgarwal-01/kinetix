@@ -1,0 +1,22 @@
+# pipelines/ml_pipeline.yaml
+name: ml_pipeline
+
+tasks:
+  - name: load_data
+    dependencies: []
+    payload:
+      file: dataset.csv
+  - name: preprocess
+    dependencies: [load_data]
+    payload:
+      rows: 500
+
+  - name: train
+    dependencies: [preprocess]
+    payload:
+      clean_rows: 480
+
+  - name: evaluate
+    dependencies: [train]
+    payload:
+      accuracy: 0.91

@@ -1,0 +1,21 @@
+name: data_classification_pipeline
+tasks:
+- dependencies: []
+  name: load_data
+  payload:
+    file: data.csv
+- dependencies:
+  - load_data
+  name: preprocess
+  payload:
+    rows: 1000
+- dependencies:
+  - preprocess
+  name: train
+  payload:
+    clean_rows: 900
+- dependencies:
+  - train
+  name: evaluate
+  payload:
+    accuracy: 0.85
